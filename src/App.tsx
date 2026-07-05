@@ -13,14 +13,14 @@ import { Routes, Route } from "react-router-dom";
 import About from "./pages/About";
 
 
-const logos = ["PRINCE", "WEBKAIZEN", "FRONTEND", "DEVELOPER"];
+const logos = ["SACHIN", "WEBKAIZEN", "FRONTEND", "DEVELOPER"];
 
 export default function App() {
   const [showWelcome, setShowWelcome] = useState(true);
   const [time, setTime] = useState("");
   const [mobileMenu, setMobileMenu] = useState(false);
 
-  const text = "PRINCE";
+  const text = "SACHIN";
   const [displayed, setDisplayed] = useState("");
   const [colorMode, setColorMode] = useState(0);
 
@@ -89,7 +89,7 @@ export default function App() {
               />
 
               <span className="text-[10px] md:text-xs tracking-[0.3em] text-white/70 uppercase font-medium">
-                PRINCE · WEBKAIZEN
+                SACHIN · WEBKAIZEN
               </span>
             </div>
             <ul className="hidden md:flex items-center gap-10 text-xs tracking-widest text-white/70 uppercase">

@@ -60,7 +60,7 @@ export default function About() {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prince Singh Resume</title>
+    <title>Sachin Gupta Resume</title>
     <style>
         * {
             margin: 0;
@@ -454,9 +454,9 @@ export default function About() {
         <div class="resume-wrapper">
             <!-- Header -->
             <div class="header">
-                <img src="https://raw.githubusercontent.com/princekumar-dev74/web-images-link/31f4e55d34521861579bab4ab322372fe7d8cec4/Name%20%3D%20Prince%20Singh.png" alt="Prince Kumar" class="profile-photo">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/file_0000000080107206bf5c7525d90cb220-AbVb7Lu4iUKGUR0wWSSuRzLzPwAYUl.png" alt="Sachin Gupta" class="profile-photo">
                 <div class="header-content">
-                    <h1>Prince Kumar</h1>
+                    <h1>Sachin Gupta</h1>
                     <p class="title">Frontend Developer | Cybersecurity & AI Enthusiast</p>
                     <div class="contact-info">
                         <div class="contact-item">
@@ -614,7 +614,7 @@ export default function About() {
 
         const a = document.createElement("a");
         a.href = url;
-        a.download = "Prince_Kumar_Resume.html";
+        a.download = "Sachin_Gupta_Resume.html";
 
         document.body.appendChild(a);
         a.click();
@@ -685,7 +685,7 @@ export default function About() {
         >
           <img
             src="/assets/prince.png"
-            alt="Prince Kumar"
+            alt="Sachin Gupta"
             className="
               w-[200px]
               sm:w-[280px]
